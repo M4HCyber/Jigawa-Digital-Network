@@ -13,5 +13,74 @@
   }
   body {
     @apply font-figtree;
+    @apply bg-bg-surface;
+    @apply text-grey-900-primary;
+
+    @apply overflow-hidden;
   }
+
+  body,
+  * {
+    @apply transition duration-300;
+  }
+  h1 {
+    @apply text-3xl font-bold sm:text-4xl md:text-5xl;
+  }
+  h2 {
+    @apply text-2xl font-semibold sm:text-3xl md:text-4xl;
+  }
+}
+
+@layer components {
+  .active {
+    @apply text-primary-600-link;
+  }
+}
+
+/* .spinnerContainer {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: conic-gradient(#0000 10%, var(--color-light--2));
+  -webkit-mask: radial-gradient(farthest-side, #0000 calc(100% - 8px), #000 0);
+  animation: rotate 1.5s infinite linear;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.spinnerFullpage {
+  margin: 2.5rem;
+  height: calc(100vh - 5rem);
+  background-color: black;
+} */
+
+.dotted-bg {
+  --dot-bg: #f9fafb;
+  --dot-color: #80848e;
+  --dot-size: 1px;
+  --dot-space: 22px;
+  background:
+    linear-gradient(
+        90deg,
+        var(--dot-bg) calc(var(--dot-space) - var(--dot-size)),
+        transparent 1%
+      )
+      center / var(--dot-space) var(--dot-space),
+    linear-gradient(
+        var(--dot-bg) calc(var(--dot-space) - var(--dot-size)),
+        transparent 1%
+      )
+      center / var(--dot-space) var(--dot-space),
+    var(--dot-color);
 }

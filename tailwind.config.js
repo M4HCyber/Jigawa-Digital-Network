@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: "class",
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
 
   theme: {
@@ -14,6 +15,7 @@ export default {
       "bg-grey-100": "#f3f4f6",
       "bg-highlight": "#ccfbf1",
       overlay: "#00000001",
+      "overlay-dark": "#00000060",
       "grey-800-inverse": "#1f2937",
 
       // Text
